@@ -1,0 +1,14 @@
+# Virtual environments
+.venv/
+django-backend/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
